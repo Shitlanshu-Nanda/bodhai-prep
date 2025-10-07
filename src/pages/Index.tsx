@@ -19,13 +19,17 @@ const Index = () => {
           BodhAI uses advanced AI to personalize your learning journey for JEE, NEET, and BITSAT preparation
         </p>
         <div className="flex flex-wrap justify-center gap-4">
-          <Button size="lg" className="gap-2">
-            <BookOpen className="h-5 w-5" />
-            Start Learning
-          </Button>
-          <Button size="lg" variant="outline">
-            View Demo
-          </Button>
+          <Link to="/dashboard">
+            <Button size="lg" className="gap-2">
+              <BookOpen className="h-5 w-5" />
+              Start Learning
+            </Button>
+          </Link>
+          <Link to="/test-config">
+            <Button size="lg" variant="outline">
+              View Demo
+            </Button>
+          </Link>
         </div>
       </section>
 
@@ -114,10 +118,12 @@ const Index = () => {
             <p className="mx-auto mb-8 max-w-2xl text-muted-foreground">
               Join thousands of students using AI-powered personalized learning to ace their competitive exams
             </p>
-            <Button size="lg" className="gap-2">
-              Get Started Now
-              <Sparkles className="h-5 w-5" />
-            </Button>
+            <Link to="/dashboard">
+              <Button size="lg" className="gap-2">
+                Get Started Now
+                <Sparkles className="h-5 w-5" />
+              </Button>
+            </Link>
           </CardContent>
         </Card>
       </section>

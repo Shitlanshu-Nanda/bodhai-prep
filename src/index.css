@@ -20,8 +20,8 @@ All colors MUST be HSL.
     --primary: 270 95% 65%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 190 100% 92%;
-    --secondary-foreground: 240 10% 10%;
+    --secondary: 245 20% 88%;
+    --secondary-foreground: 245 80% 25%;
 
     --muted: 220 20% 94%;
     --muted-foreground: 240 5% 45%;
@@ -61,8 +61,8 @@ All colors MUST be HSL.
     --primary: 270 95% 65%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 250 30% 18%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 245 15% 22%;
+    --secondary-foreground: 245 20% 90%;
 
     --muted: 250 30% 18%;
     --muted-foreground: 240 5% 70%;

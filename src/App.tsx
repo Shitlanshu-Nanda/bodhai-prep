@@ -8,6 +8,7 @@ import Dashboard from "./pages/Dashboard";
 import TestConfig from "./pages/TestConfig";
 import Test from "./pages/Test";
 import Results from "./pages/Results";
+import PerformanceAnalytics from "./pages/PerformanceAnalytics";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -24,6 +25,7 @@ const App = () => (
           <Route path="/test-config" element={<TestConfig />} />
           <Route path="/test" element={<Test />} />
           <Route path="/results" element={<Results />} />
+          <Route path="/analytics" element={<PerformanceAnalytics />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

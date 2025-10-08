@@ -60,17 +60,19 @@ const Index = () => {
             </CardContent>
           </Card>
 
-          <Card className="border-2 transition-all hover:border-primary hover:shadow-lg">
-            <CardContent className="p-6">
-              <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10">
-                <BarChart3 className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="mb-2 text-xl font-semibold">Performance Analytics</h3>
-              <p className="text-muted-foreground">
-                Detailed insights and visualizations to track your progress
-              </p>
-            </CardContent>
-          </Card>
+          <Link to="/analytics" className="block">
+            <Card className="border-2 transition-all hover:border-primary hover:shadow-lg cursor-pointer">
+              <CardContent className="p-6">
+                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10">
+                  <BarChart3 className="h-6 w-6 text-primary" />
+                </div>
+                <h3 className="mb-2 text-xl font-semibold">Performance Analytics</h3>
+                <p className="text-muted-foreground">
+                  Detailed insights and visualizations to track your progress
+                </p>
+              </CardContent>
+            </Card>
+          </Link>
 
           <Card className="border-2 transition-all hover:border-primary hover:shadow-lg">
             <CardContent className="p-6">
